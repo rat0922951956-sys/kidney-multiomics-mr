@@ -1,0 +1,8 @@
+numpy
+pandas
+scipy
+matplotlib>=3.9
+seaborn
+h5py
+requests
+pillow

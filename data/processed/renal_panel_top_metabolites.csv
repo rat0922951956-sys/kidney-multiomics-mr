@@ -1,0 +1,11 @@
+﻿Trait,Predictor_set,Feature,norm_score,Source_Excel_row
+Renal_Disease,PANEL,Albumin,-6.0284404069375,519
+Renal_Disease,PANEL,VLDL.size,-4.51124825525307,520
+Renal_Disease,PANEL,Total.FA,-4.09395437765152,521
+Renal_Disease,PANEL,Glucose,-3.1595372815261,522
+Renal_Disease,PANEL,Total.L,-3.05048246000705,523
+Renal_Disease,PANEL,Clinical.LDL.C,-2.56553361825127,524
+Renal_Disease,PANEL,non.HDL.C,-2.294624040868,525
+Renal_Disease,PANEL,PUFA,-2.27972708174614,526
+Renal_Disease,PANEL,VLDL.L,-2.19866506192184,527
+Renal_Disease,PANEL,Total.C,-2.19074430282719,528
